@@ -1,12 +1,14 @@
-# Tech-World AI Context Framework
+# Vector — Tech-World AI Context Framework
 
-**Controlled continuity for ChatGPT, Codex, and AI coding agents.**
+**Your intelligence. Your knowledge. Your control.**
+
+Vector is Tech-World LLC's provider-independent AI continuity architecture. It preserves authorized knowledge, decisions, corrections and implementation evidence across AI-assisted workflows. The underlying model and available integrations can vary; Vector is not a separately trained model and does not grant access to private records.
 
 [![Version](https://img.shields.io/badge/version-2.2.1-blue)](VERSION)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
-  <img src="assets/social-preview.svg" alt="Tech-World AI Context Framework — Intent to Evidence to Implementation to Verification" width="100%">
+  <img src="assets/social-preview.svg" alt="Vector by Tech-World LLC — Intelligence, continuity and control" width="100%">
 </p>
 
 A layered, versioned framework for keeping long-running AI-assisted work grounded in **current project truth** without destroying **historical truth**.
@@ -18,7 +20,21 @@ A layered, versioned framework for keeping long-running AI-assisted work grounde
 
 **Current framework version: 2.2.1**
 
-Created and maintained by **Tech-World LLC**.
+Created and maintained by **[Tech-World LLC](https://tech-worldllc.com)**. Founder: [Jared Futch](https://github.com/jaredfutch).
+
+## What is Vector, and who is it for?
+
+Vector provides open-source operating guidance, templates and schemas for developers, businesses and technical teams managing long-running AI-assisted projects. The MIT-licensed framework materials are free to use; hosting, AI subscriptions and integration services may have separate costs.
+
+## Can different AI providers use it?
+
+The public framework is intended for ChatGPT, Codex, Claude, Gemini and local AI workflows. Each environment must independently verify its authorized connectors, authentication and available capabilities. Reading public guidance does not authorize private context retrieval. No universal integration or complete conversation archive is claimed.
+
+## How do I discover the public guidance?
+
+Start at the existing [public bootstrap](https://tech-worldllc.com/ai-context/bootstrap.md). See [Vector public discovery](docs/vector-discovery.md) for the planned web presentation and compatibility boundaries. Existing repository names, URLs and released version identifiers remain unchanged.
+
+**Public presentation updated:** December 11, 2026. This documentation update does not change the released framework version.
 
 ## What changed in v2.2
 
