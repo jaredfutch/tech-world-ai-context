@@ -1,18 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
-  <title id="title">Tech-World AI Context Framework</title>
-  <desc id="desc">Controlled continuity for ChatGPT, Codex and AI coding agents</desc>
-  <rect width="1280" height="640" fill="#0d1117"/>
-  <rect x="58" y="58" width="1164" height="524" rx="28" fill="#161b22" stroke="#30363d" stroke-width="2"/>
-  <text x="96" y="155" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="3">TECH-WORLD LLC</text>
-  <text x="96" y="250" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">AI Context Framework</text>
-  <text x="96" y="315" fill="#c9d1d9" font-family="Arial, Helvetica, sans-serif" font-size="31">Controlled continuity for ChatGPT, Codex &amp; AI coding agents</text>
-  <line x1="96" y1="372" x2="1184" y2="372" stroke="#30363d" stroke-width="2"/>
-  <text x="96" y="445" fill="#58a6ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">INTENT</text>
-  <text x="258" y="445" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="30">→</text>
-  <text x="316" y="445" fill="#58a6ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">EVIDENCE</text>
-  <text x="505" y="445" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="30">→</text>
-  <text x="563" y="445" fill="#58a6ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">IMPLEMENTATION</text>
-  <text x="835" y="445" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="30">→</text>
-  <text x="893" y="445" fill="#58a6ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">VERIFICATION</text>
-  <text x="96" y="522" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="25">Open source • MIT licensed • tech-world-ai-context</text>
+<title id="title">Vector by Tech-World LLC</title><desc id="desc">Your intelligence. Your knowledge. Your control. Open-source AI continuity framework.</desc>
+<rect width="1280" height="640" fill="#0c192d"/><rect x="58" y="58" width="1164" height="524" rx="28" fill="#12243d" stroke="#304d70" stroke-width="2"/>
+<rect x="96" y="99" width="76" height="76" rx="16" fill="#17365d"/><path d="M107 114h14l13 31 13-31h14l-27 50Z" fill="#83bfff"/><path d="M127 114h14l-7 16Z" fill="#e3f1ff"/>
+<text x="194" y="150" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="7">VECTOR</text>
+<text x="96" y="255" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Your intelligence. Your knowledge.</text>
+<text x="96" y="320" fill="#83bfff" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Your control.</text>
+<text x="96" y="378" fill="#c7d6eb" font-family="Arial, Helvetica, sans-serif" font-size="28">Provider-independent AI continuity architecture</text>
+<line x1="96" y1="420" x2="1184" y2="420" stroke="#304d70" stroke-width="2"/>
+<text x="96" y="482" fill="#83bfff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">GUIDANCE  /  CONTEXT  /  EVIDENCE</text>
+<text x="96" y="530" fill="#c7d6eb" font-family="Arial, Helvetica, sans-serif" font-size="24">Developed by Tech-World LLC | MIT licensed framework</text>
 </svg>
