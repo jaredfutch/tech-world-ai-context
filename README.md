@@ -119,6 +119,8 @@ The public schemas are in [`schemas/`](schemas/).
 
 ## Quick start
 
+Use [Vector Start](VECTOR-START.txt) for a portable activation prompt and [Universal Connect](docs/universal-connect.md) for provider-specific retrieval routes. Visit the deployed [Vector public overview](https://tech-worldllc.com/vector/).
+
 ### 1. Host a stable public bootstrap
 
 Publish a small public entry point at a stable URL you control. Tech-World's reference implementation is:
